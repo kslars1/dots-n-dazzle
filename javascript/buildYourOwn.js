@@ -10,23 +10,22 @@ let button = document.querySelector()
 button.onClick();
 
 
-
-
 const addToCart()
 
 
-const cart []
+const cart [color, size]
 
 
-
-const color
-
-
-const size
+const color = document.querySelector("byoColor").value;
 
 
-const charms
+const size = document.querySelector("byoSize").value;
 
+const charmValue =  (true : false)
+let document.
+function
+querySelector(byoCharms)
+{
 
 const stripes
 
