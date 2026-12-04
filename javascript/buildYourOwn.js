@@ -1,13 +1,22 @@
-const init ()
+const init = () => {
 
-let button = document.querySelector()
-button.onClick();
+    let colorButton = document.querySelector(#colorButton);
+    colorButton.onClick = getColor();
 
-let button = document.querySelector()
-button.onClick();
+    let getColor = () => {
+        let  color =  document.querySelector("#colorButton");
+        let newColor = color.value;
+        console.log(newColor);
+        return newColor;
+    }
 
-let button = document.querySelector()
-button.onClick();
+}
+
+window.onload = init;
+
+
+//Function to return color from color button
+
 
 
 const addToCart()
@@ -20,6 +29,9 @@ const color = document.querySelector("byoColor").value;
 
 
 const size = document.querySelector("byoSize").value;
+
+
+
 
 const charmValue =  (true : false)
 let document.
